@@ -1,0 +1,126 @@
+#border{
+  padding: 0px;
+  border: 20px solid red;
+  border-radius: 12px;
+  animation: colorCycle 12s ease-in-out infinite;
+}
+
+@keyframes colorCycle {
+  0%   { border-color: red; }
+  25%  { border-color: orange; }
+  50%  { border-color: yellow; }
+  75%  { border-color: orange; }
+  100% { border-color: red; }
+
+}
+
+#background{
+    margin: 0px;
+    height: 600vh;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 0px;
+    background-color: tan;
+}
+
+body{
+    position: relative;
+}
+
+header{
+    position: fixed;
+    top: 30;
+    width: 95%;
+    background-color: tan;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+.container{
+    width: 1280px;
+    margin: auto;
+}
+
+.navbar{
+    width: 95%;
+    margin: auto;
+    min-height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.nav-branding{
+    font-size: 3rem;
+    font-style: italic;
+    font-family: cursive;
+    color: black;
+}
+
+#home-section {
+  scroll-margin-top: 70px;
+}
+
+#about-section {
+  scroll-margin-top: 70px;
+}
+
+#project-section {
+  scroll-margin-top: 70px;
+}
+
+#contact-section {
+  scroll-margin-top: 70px;
+}
+
+.home, .about, .projects, .contact{
+    height: 720px;
+    margin-top: 70px;
+}
+
+.about, .projects, .contact{
+    margin-top: 0;
+}
+
+h1{
+    text-align: center;
+    font-style: italic;
+    font-family: cursive;
+}
+
+p{
+    margin-left: 20px;
+    font-style: italic;
+    font-family: cursive;
+    font-size: 1.5rem;
+}
+
+img{
+    align-items: center;
+}
+
+@media(max-width:1280px){
+    .container{
+        width: 100%;
+    }
+}
+
