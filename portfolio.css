@@ -1,3 +1,9 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
 #border{
   padding: 0px;
   border: 20px solid red;
@@ -33,9 +39,9 @@ body{
 header{
     position: fixed;
     padding: 0px;   
-    top: 5px;
-    width: 95.5%;
-    height: 80px;
+    top: 0px;
+    width: 96.9%;
+    height: 90px;
     display: flex;
     background-color: tan;
 }
@@ -117,7 +123,7 @@ a{
 }
 
 .contact{
-    height: 200px;
+    height: 720px;
     margin-top: 0px;
 }
 
