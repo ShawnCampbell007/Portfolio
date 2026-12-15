@@ -101,12 +101,23 @@ a{
   scroll-margin-top: 70px;
 }
 
-.home, .about, .projects, .contact{
-    height: 720px;
+.home{
+    height: 620px;
     margin-top: 70px;
 }
 
-.about, .projects, .contact{
+.about{
+    height: 790px;
+    margin-top: 0px;
+}
+
+.projects{
+    height: 720px;
+    margin-top: 0px;
+}
+
+.contact{
+    height: 200px;
     margin-top: 0px;
 }
 
