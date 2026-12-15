@@ -1,6 +1,7 @@
 #border{
   padding: 0px;
   border: 20px solid red;
+  top: 0px;
   border-radius: 12px;
   animation: colorCycle 12s ease-in-out infinite;
 }
@@ -16,6 +17,7 @@
 
 #background{
     margin: 0px;
+    top: 0px;
     height: 600vh;
     display: flex;
     flex-direction: column;
@@ -30,8 +32,11 @@ body{
 
 header{
     position: fixed;
-    top: 30;
-    width: 95%;
+    padding: 0px;   
+    top: 5px;
+    width: 95.5%;
+    height: 80px;
+    display: flex;
     background-color: tan;
 }
 
@@ -54,8 +59,10 @@ a{
 }
 
 .navbar{
-    width: 95%;
-    margin: auto;
+    width: 100%;
+    margin-right: 20px;
+    border-top: 20px solid red;
+    animation: colorCycle 12s ease-in-out infinite;
     min-height: 70px;
     display: flex;
     justify-content: space-between;
@@ -66,10 +73,12 @@ a{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-right: 20px;
     gap: 60px;
 }
 
 .nav-branding{
+    margin-left: 20px;
     font-size: 3rem;
     font-style: italic;
     font-family: cursive;
@@ -98,7 +107,7 @@ a{
 }
 
 .about, .projects, .contact{
-    margin-top: 0;
+    margin-top: 0px;
 }
 
 h1{
@@ -109,6 +118,7 @@ h1{
 
 p{
     margin-left: 20px;
+    margin-right: 20px;
     font-style: italic;
     font-family: cursive;
     font-size: 1.5rem;
